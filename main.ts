@@ -509,7 +509,7 @@ function gridText(p: Puzzle, grid: Int8Array): string {
 // Main: one run over the whole set, work budgeted by puzzle area.
 // ---------------------------------------------------------------------------
 
-const TOTAL_WORK = 900_000; // counted line solves for the whole set
+const TOTAL_WORK = 800_000; // counted line solves for the whole set
 
 function main(): void {
   const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
